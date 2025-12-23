@@ -1,3 +1,4 @@
 uploads/*
 !uploads/.gitkeep
 config/.env
+.DS_Store
